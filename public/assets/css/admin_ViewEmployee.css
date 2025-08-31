@@ -1,0 +1,163 @@
+.form__addUser{
+    display: none;
+}
+.form__input {
+    margin: 5px;
+    display: flex;
+}
+
+.form__input input{
+    flex: 1;
+}
+
+.form__flexbox {
+    display: flex;
+}
+
+/* THÔNG TIN CÁ NHÂN */
+.input_info {
+    border: 1px solid black;
+    padding: 5px;
+    /* height: 500px; */
+}
+
+.input__profile__c1 {
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+}
+
+.input__profile__c1 .form__input label{
+    min-width: 75px;
+}
+
+.input__profile__c2 {
+    display: flex;
+    margin: 10px;
+    flex-direction: column;
+}
+
+.input__profile__c2 .form__input label{
+    min-width: 75px;
+}
+
+.form__image {
+    /* border: 1px solid black; */
+    height: 165px;
+    width: 124px;
+}
+
+.form__inputImage {
+    border: 1px solid black;
+    margin: 12px 21px;
+}
+
+.img__employee {
+    width: 124px;
+    height: 100%;
+    display: block;
+}
+
+.form__right {
+    display: flex;
+
+}
+
+.input__fullnameGender {
+    /* display: flex; */
+}
+
+.form__box__02{
+    margin-top: 5px;
+}
+
+.form__box__02 .form__input label {
+    min-width: 135px;
+}
+
+.form__box__02 .r4{
+    display: flex;
+    width: 100%;
+}
+
+.form__box__02 .r4 .c1{
+    width: 50%;
+}
+
+.form__box__02 .r4 .c2{
+    width: 50%;
+}
+
+/* THÔNG TIN GIA ĐÌNH */
+.title__box{
+    background-color: #6494ed;
+    height: 30px;
+    margin: 5px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.title__box p{
+    margin: 0 5px;
+}
+
+p{
+    margin: 0;
+}
+
+.info__familymember {
+    width: 100%;
+    /* border: 1px solid black; */
+    margin: 5px;
+    padding: 5px;
+}
+
+.box_info_member .r1{
+    display: flex;
+    width: auto;
+}
+
+.box_info_member .r1 .form__input{
+    margin-right: 12px;
+}
+
+.box_info_member .r2 {
+    display: flex;
+}
+
+.box_info_member .form__input label{
+    min-width: 135px;
+}
+
+/* THÔNG TIN ĐÀO TẠO */
+.info__training {
+    /* border: 1px solid black; */
+    padding: 5px;
+    margin: 5px;
+    /* width: 100%; */
+}
+
+.info__training .r1{
+    display: flex;
+}
+
+.info__training .form__input label{
+    min-width: 135px;
+}
+
+/* THÔNG TIN LÀM VIỆC */
+.info__working {
+    /* border: 1px solid black; */
+    padding: 5px;
+    margin: 5px;
+    /* width: 50%; */
+}
+
+.box_info_working .r1{
+    display: flex;
+}
+
+.box_info_working .form__input label{
+    min-width: 135px;
+}
